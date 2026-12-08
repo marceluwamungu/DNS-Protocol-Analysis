@@ -1,0 +1,7 @@
+Experiment,Domain,Cold Average (ms),Warm Average (ms),Reduction (%)
+Python DNS Cache,example.com,4.169,0.056,98.65
+Python DNS Cache,google.com,2.8,0.058,97.92
+Python DNS Cache,wikipedia.org,3.444,0.057,98.35
+Windows DNS Lookup,example.com,7.662,0.34,95.56
+Windows DNS Lookup,google.com,6.091,0.783,87.15
+Windows DNS Lookup,wikipedia.org,4.763,0.65,86.36
